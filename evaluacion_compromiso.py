@@ -32,6 +32,7 @@ def main() -> None:
         ["CLI-004", 150, 6],   # Medio (ni Alto ni Bajo)
         ["CLI-005", 300, 5],   # Medio (duración >180s, pero clics no >8)
         ["CLI-006", 190, 9],   # Alto (>180s y >8 clics)
+        ["CLI-007", 999, 9],
     ]
 
     generar_informe(sesiones)
